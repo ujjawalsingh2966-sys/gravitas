@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <meta
+      name="description"
+      content="GRAVITAS is a minimal, offline-first workout tracker, 542-exercise library, AI Coach, and AI Form Check PWA."
+    />
+    <meta property="og:title" content="GRAVITAS — Workout Tracker &amp; AI Form Check" />
+    <meta
+      property="og:description"
+      content="542+ exercises, guided training splits, offline logging, and AI form feedback."
+    />
+    <meta property="og:type" content="website" />
+    <title>GRAVITAS — Workout Tracker &amp; AI Form Check</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="GRAVITAS Home">
+          <img src="./favicon.svg" alt="" width="28" height="28" />
+          <span>GRAVITAS</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#exercise-lab">Exercise Guide</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="../web/index.html" class="btn btn-ghost btn-sm js-app-link">Open App</a>
+          <a href="#waitlist" class="btn btn-primary btn-sm">Get Early Access</a>
+        </div>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Toggle menu"
+        >
+          ☰
+        </button>
+      </div>
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <a href="#features">Features</a>
+        <a href="#exercise-lab">Exercise Guide</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="../web/index.html" class="btn btn-secondary btn-block js-app-link">Open App</a>
+        <a href="#waitlist" class="btn btn-primary btn-block">Get Early Access</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-stagger">
+            <p class="eyebrow">Workout Tracker &amp; AI Coaching</p>
+            <h1 class="hero-title">Track every lift cleanly. Check your form with AI.</h1>
+            <p class="hero-subtitle">
+              A fast, offline-first training app with 542 exercises, ready-to-run splits, muscle
+              guides, and AI video form analysis — without bloated feeds or clutter.
+            </p>
+            <div class="hero-ctas">
+              <a href="../web/index.html" class="btn btn-primary js-app-link">Start Free</a>
+              <a href="#pricing" class="btn btn-secondary">View Plans</a>
+            </div>
+            <div class="hero-meta">
+              <span>542+ exercises</span>
+              <span>Works offline</span>
+              <span>kg &amp; lbs</span>
+              <span>AI Form Check</span>
+            </div>
+          </div>
+
+          <div class="preview-card hero-preview-enter" aria-label="Interactive GRAVITAS preview">
+            <div class="preview-header">
+              <span class="preview-title" id="phoneTitle">Today's Lift</span>
+              <span class="preview-pill" id="phonePill">Push Pull Legs</span>
+            </div>
+
+            <div class="preview-tabs" role="tablist" aria-label="Preview tabs">
+              <button class="preview-tab active" data-screen="lift" type="button" role="tab" aria-selected="true">
+                Workout
+              </button>
+              <button class="preview-tab" data-screen="form" type="button" role="tab" aria-selected="false">
+                Form Check
+              </button>
+              <button class="preview-tab" data-screen="progress" type="button" role="tab" aria-selected="false">
+                Progress
+              </button>
+              <button class="preview-tab" data-screen="coach" type="button" role="tab" aria-selected="false">
+                AI Coach
+              </button>
+            </div>
+
+            <div class="preview-body" id="phoneBody"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section section-alt" id="features">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Features</p>
+            <h2>Everything useful on the gym floor. Nothing extra.</h2>
+            <p>Built as a lightweight Progressive Web App that stays out of your way between sets.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card" data-reveal style="--reveal-delay: 0ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <h3>542+ Exercise Library</h3>
+              <p>Filter by muscle group, equipment, and difficulty with setup cues and bench angle guides.</p>
+            </article>
+
+            <article class="feature-card" data-reveal style="--reveal-delay: 60ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <line x1="12" y1="20" x2="12.01" y2="20" />
+                </svg>
+              </div>
+              <h3>Offline-First Logging</h3>
+              <p>Sets save instantly on your device even with zero signal, then sync to your account later.</p>
+            </article>
+
+            <article class="feature-card" data-reveal style="--reveal-delay: 120ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <h3>Structured Splits</h3>
+              <p>Start with Push Pull Legs, Upper Lower, or Beginner 3-Day — or log freestyle sessions anytime.</p>
+            </article>
+
+            <article class="feature-card" data-reveal style="--reveal-delay: 0ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="23 7 16 12 23 17 23 7" />
+                  <rect x="1" y="5" width="15" height="14" rx="2" />
+                </svg>
+              </div>
+              <h3>AI Video Form Check</h3>
+              <p>Record or upload a short clip for a 0–100 score, technique wins, mistake fixes, and safety notes.</p>
+            </article>
+
+            <article class="feature-card" data-reveal style="--reveal-delay: 60ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <h3>AI Coach</h3>
+              <p>Ask for exercise swaps, progression targets, or recovery advice right inside your training flow.</p>
+            </article>
+
+            <article class="feature-card" data-reveal style="--reveal-delay: 120ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                </svg>
+              </div>
+              <h3>Strength &amp; Volume Stats</h3>
+              <p>Track streaks, personal bests, and session volume with quick 2.5 kg and 1-rep steppers.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exercise Lab -->
+      <section class="section" id="exercise-lab">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Exercise Guide</p>
+            <h2>Targeted muscle anatomy and setup cues.</h2>
+            <p>Pick a muscle group or click an exercise to inspect primary/secondary muscles and bench angle.</p>
+          </div>
+
+          <div class="lab-card" data-reveal>
+            <div>
+              <div class="muscle-chips" id="muscleChips" role="tablist" aria-label="Select muscle group">
+                <button class="muscle-chip active" data-muscle="chest" type="button">Chest</button>
+                <button class="muscle-chip" data-muscle="back" type="button">Back</button>
+                <button class="muscle-chip" data-muscle="legs" type="button">Legs</button>
+                <button class="muscle-chip" data-muscle="shoulders" type="button">Shoulders</button>
+                <button class="muscle-chip" data-muscle="abs" type="button">Core</button>
+              </div>
+
+              <div class="lab-list" id="labExerciseList"></div>
+
+              <a href="../web/index.html" class="btn btn-secondary btn-sm js-app-link">
+                Open Full Exercise Library →
+              </a>
+            </div>
+
+            <div class="lab-visual">
+              <div class="anatomy-stage">
+                <div class="anatomy-header">
+                  <span style="font-size:0.78rem;font-weight:600;color:var(--muted);">Anterior &amp; Posterior</span>
+                  <div class="anatomy-legend">
+                    <span><i class="legend-dot primary"></i>Primary</span>
+                    <span><i class="legend-dot secondary"></i>Secondary</span>
+                  </div>
+                </div>
+
+                <svg class="muscle-svg" viewBox="0 0 276 268" xmlns="http://www.w3.org/2000/svg" aria-label="Front and back human muscle anatomy diagram">
+                  <!-- FRONT FIGURE (center x = 68) -->
+                  <g>
+                    <!-- Head & neck -->
+                    <path class="anatomy-silhouette" d="M68 9 C59 9 55 15 55 24 C55 31 59 37 64 38 L63 42 C53 45 41 49 32 54 C25 58 23 68 23 79 C22 89 22 97 22 103 C19 112 17 123 16 134 L12 145 C12 148 14 150 17 148 L22 138 L24 134 C27 124 29 113 31 103 C34 96 36 86 38 77 C41 89 44 102 47 113 C45 123 41 135 41 151 C41 166 43 179 45 189 C43 200 42 212 45 224 C47 232 48 238 48 242 L44 251 C44 254 48 255 56 254 C59 253 60 250 59 243 C60 232 62 219 61 206 C60 198 61 193 62 187 C63 172 65 156 68 142 C71 156 73 172 74 187 C75 193 76 198 75 206 C74 219 76 232 77 243 C76 250 77 253 80 254 C88 255 92 254 92 251 L88 242 C88 238 89 232 91 224 C94 212 93 200 91 189 C93 179 95 166 95 151 C95 135 91 123 89 113 C92 102 95 89 98 77 C100 86 102 96 105 103 C107 113 109 124 112 134 L114 138 L119 148 C122 150 124 148 124 145 L120 134 C119 123 117 112 114 103 C114 97 114 89 113 79 C113 68 111 58 104 54 C95 49 83 45 73 42 L72 38 C77 37 81 31 81 24 C81 15 77 9 68 9 Z" />
+
+                    <!-- Traps (Front) -->
+                    <path class="muscle-part" data-part="traps" d="M63 42 C56 45 47 48 39 52 L51 54 C57 50 62 46 65 42 Z" />
+                    <path class="muscle-part" data-part="traps" d="M73 42 C80 45 89 48 97 52 L85 54 C79 50 74 46 71 42 Z" />
+
+                    <!-- Deltoids (Front) -->
+                    <path class="muscle-part" data-part="delts" d="M39 52 C30 54 24 61 25 74 C28 77 34 75 37 69 C39 63 40 57 39 52 Z" />
+                    <path class="muscle-part" data-part="delts" d="M97 52 C106 54 112 61 111 74 C108 77 102 75 99 69 C97 63 96 57 97 52 Z" />
+
+                    <!-- Pectorals -->
+                    <path class="muscle-part" data-part="chest" d="M66.5 55 C58 54 46 55 40 60 C39 68 41 76 49 79 C57 81 64 79 66.5 74 Z" />
+                    <path class="muscle-part" data-part="chest" d="M69.5 55 C78 54 90 55 96 60 C97 68 95 76 87 79 C79 81 72 79 69.5 74 Z" />
+
+                    <!-- Biceps -->
+                    <path class="muscle-part" data-part="biceps" d="M25 76 C22 84 23 95 28 101 C32 98 35 88 35 77 C32 75 28 75 25 76 Z" />
+                    <path class="muscle-part" data-part="biceps" d="M111 76 C114 84 113 95 108 101 C104 98 101 88 101 77 C104 75 108 75 111 76 Z" />
+
+                    <!-- Forearms -->
+                    <path class="muscle-part" data-part="forearms" d="M23 104 C20 113 18 124 18 133 L24 134 C27 124 29 114 29 105 Z" />
+                    <path class="muscle-part" data-part="forearms" d="M113 104 C116 113 118 124 118 133 L112 134 C109 124 107 114 107 105 Z" />
+
+                    <!-- Lats (Front edge) -->
+                    <path class="muscle-part" data-part="lats" d="M40 77 C42 89 45 100 49 108 L49 94 C47 86 44 80 40 77 Z" />
+                    <path class="muscle-part" data-part="lats" d="M96 77 C94 89 91 100 87 108 L87 94 C89 86 92 80 96 77 Z" />
+
+                    <!-- Abs & Obliques -->
+                    <path class="muscle-part" data-part="abs" d="M58 82 L67 82 L67 93 L57 93 Z M69 82 L78 82 L79 93 L69 93 Z M57 95 L67 95 L67 106 L58 106 Z M69 95 L79 95 L78 106 L69 106 Z M58 108 L67 108 L67 124 C63 124 60 120 58 108 Z M69 108 L78 108 C76 120 73 124 69 124 Z" />
+                    <path class="muscle-part" data-part="abs" d="M50 88 C51 98 52 109 55 118 L57 113 C56 104 55 95 54 87 Z" />
+                    <path class="muscle-part" data-part="abs" d="M86 88 C85 98 84 109 81 118 L79 113 C80 104 81 95 82 87 Z" />
+
+                    <!-- Quadriceps -->
+                    <path class="muscle-part" data-part="quads" d="M44 134 C41 149 42 169 46 184 L53 182 C52 166 51 148 51 134 Z" />
+                    <path class="muscle-part" data-part="quads" d="M52 134 C53 151 54 169 55 184 C60 183 62 174 63 158 C62 146 59 136 52 134 Z" />
+                    <path class="muscle-part" data-part="quads" d="M92 134 C95 149 94 169 90 184 L83 182 C84 166 85 148 85 134 Z" />
+                    <path class="muscle-part" data-part="quads" d="M84 134 C83 151 82 169 81 184 C76 183 74 174 73 158 C74 146 77 136 84 134 Z" />
+
+                    <!-- Calves (Front) -->
+                    <path class="muscle-part" data-part="calves" d="M46 201 C43 211 44 223 48 235 L52 235 C51 223 50 211 49 201 Z" />
+                    <path class="muscle-part" data-part="calves" d="M90 201 C93 211 92 223 88 235 L84 235 C85 223 86 211 87 201 Z" />
+
+                    <!-- Subtle structural lines -->
+                    <path class="anatomy-line" d="M56 50 Q68 53 80 50 M50 188 Q54 191 58 188 M78 188 Q82 191 86 188" />
+                    <text class="anatomy-label" x="68" y="265">FRONT</text>
+                  </g>
+
+                  <!-- BACK FIGURE (center x = 208) -->
+                  <g>
+                    <!-- Silhouette -->
+                    <path class="anatomy-silhouette" d="M208 9 C199 9 195 15 195 24 C195 31 199 37 204 38 L203 42 C193 45 181 49 172 54 C165 58 163 68 163 79 C162 89 162 97 162 103 C159 112 157 123 156 134 L152 145 C152 148 154 150 157 148 L162 138 L164 134 C167 124 169 113 171 103 C174 96 176 86 178 77 C181 89 184 102 187 113 C185 123 181 135 181 151 C181 166 183 179 185 189 C183 200 182 212 185 224 C187 232 188 238 188 242 L184 251 C184 254 188 255 196 254 C199 253 200 250 199 243 C200 232 202 219 201 206 C200 198 201 193 202 187 C203 172 205 156 208 142 C211 156 213 172 214 187 C215 193 216 198 215 206 C214 219 216 232 217 243 C216 250 217 253 220 254 C228 255 232 254 232 251 L228 242 C228 238 229 232 231 224 C234 212 233 200 231 189 C233 179 235 166 235 151 C235 135 231 123 229 113 C232 102 235 89 238 77 C240 86 242 96 245 103 C247 113 249 124 252 134 L254 138 L259 148 C262 150 264 148 264 145 L260 134 C259 123 257 112 254 103 C254 97 254 89 253 79 C253 68 251 58 244 54 C235 49 223 45 213 42 L212 38 C217 37 221 31 221 24 C221 15 217 9 208 9 Z" />
+
+                    <!-- Trapezius (Diamond) -->
+                    <path class="muscle-part" data-part="traps" d="M204 40 C197 44 188 49 179 52 L192 67 C199 75 204 82 208 87 C212 82 217 75 224 67 L237 52 C228 49 219 44 212 40 Z" />
+
+                    <!-- Rear Deltoids -->
+                    <path class="muscle-part" data-part="delts" d="M179 52 C170 54 164 62 165 73 C169 76 175 73 179 67 C181 61 182 56 179 52 Z" />
+                    <path class="muscle-part" data-part="delts" d="M237 52 C246 54 252 62 251 73 C247 76 241 73 237 67 C235 61 234 56 237 52 Z" />
+
+                    <!-- Triceps -->
+                    <path class="muscle-part" data-part="triceps" d="M165 76 C162 85 163 97 169 102 C174 98 176 87 175 77 Z" />
+                    <path class="muscle-part" data-part="triceps" d="M251 76 C254 85 253 97 247 102 C242 98 240 87 241 77 Z" />
+
+                    <!-- Forearms (Back) -->
+                    <path class="muscle-part" data-part="forearms" d="M163 105 C160 114 158 124 158 133 L164 134 C167 124 169 114 169 106 Z" />
+                    <path class="muscle-part" data-part="forearms" d="M253 105 C256 114 258 124 258 133 L252 134 C249 124 247 114 247 106 Z" />
+
+                    <!-- Latissimus Dorsi -->
+                    <path class="muscle-part" data-part="lats" d="M206 88 C201 82 195 74 189 68 C184 71 179 74 178 78 C179 93 185 107 194 117 C201 113 205 103 206 88 Z" />
+                    <path class="muscle-part" data-part="lats" d="M210 88 C215 82 221 74 227 68 C232 71 237 74 238 78 C237 93 231 107 222 117 C215 113 211 103 210 88 Z" />
+
+                    <!-- Lower Back / Erectors -->
+                    <path class="muscle-part" data-part="lower-back" d="M198 106 L206 102 L206 123 L197 123 Z M218 106 L210 102 L210 123 L219 123 Z" />
+
+                    <!-- Glutes -->
+                    <path class="muscle-part" data-part="glutes" d="M207 125 C197 124 188 127 185 135 C183 144 189 150 198 150 C204 149 207 143 207 135 Z" />
+                    <path class="muscle-part" data-part="glutes" d="M209 125 C219 124 228 127 231 135 C233 144 227 150 218 150 C212 149 209 143 209 135 Z" />
+
+                    <!-- Hamstrings -->
+                    <path class="muscle-part" data-part="hamstrings" d="M185 151 C183 164 185 177 188 186 L202 186 C203 173 203 161 201 151 Z" />
+                    <path class="muscle-part" data-part="hamstrings" d="M231 151 C233 164 231 177 228 186 L214 186 C213 173 213 161 215 151 Z" />
+
+                    <!-- Calves (Posterior) -->
+                    <path class="muscle-part" data-part="calves" d="M186 198 C182 209 183 221 189 232 C194 232 198 223 199 211 C199 203 194 197 186 198 Z" />
+                    <path class="muscle-part" data-part="calves" d="M230 198 C234 209 233 221 227 232 C222 232 218 223 217 211 C217 203 222 197 230 198 Z" />
+
+                    <!-- Spine line -->
+                    <path class="anatomy-line" d="M208 42 L208 124" />
+                    <text class="anatomy-label" x="208" y="265">BACK</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="lab-detail" id="labDetailCard"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="section section-alt" id="pricing">
+        <div class="container">
+          <div class="section-head centered" data-reveal>
+            <p class="eyebrow">Pricing</p>
+            <h2>Simple plans. Core tracking stays free.</h2>
+            <p>Track workouts for free forever. Upgrade to Pro for managed AI coaching and video form checks.</p>
+          </div>
+
+          <div class="pricing-controls" data-reveal>
+            <div class="segmented" role="group" aria-label="Billing interval">
+              <button type="button" class="active" data-billing="monthly">Monthly</button>
+              <button type="button" data-billing="yearly">Yearly (Save 25%)</button>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Currency">
+              <button type="button" class="active" data-currency="INR">INR (₹)</button>
+              <button type="button" data-currency="USD">USD ($)</button>
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card" data-reveal style="--reveal-delay: 0ms">
+              <div class="price-top">
+                <h3>Free</h3>
+              </div>
+              <p class="price-desc">For everyday workout planning and logging.</p>
+              <div class="price-amount">
+                <strong id="freePrice">₹0</strong>
+                <span>/ forever</span>
+              </div>
+              <p class="price-sub">No card required</p>
+              <ul class="price-list">
+                <li>542+ exercise database &amp; custom exercises</li>
+                <li>Push Pull Legs, Upper Lower &amp; Beginner splits</li>
+                <li>Offline workout logger &amp; rest timer</li>
+                <li>Muscle maps, bench angles &amp; video guides</li>
+                <li>Progress history &amp; cloud account sync</li>
+              </ul>
+              <a href="../web/index.html" class="btn btn-secondary btn-block js-app-link">Start Free</a>
+            </article>
+
+            <article class="price-card featured" data-reveal style="--reveal-delay: 80ms">
+              <div class="price-top">
+                <h3>Pro</h3>
+                <span class="price-badge">Recommended</span>
+              </div>
+              <p class="price-desc">Managed AI Form Check and AI Coach with zero setup.</p>
+              <div class="price-amount">
+                <strong id="proPrice">₹299</strong>
+                <span id="proInterval">/ month</span>
+              </div>
+              <p class="price-sub" id="proSubNote">Cancel anytime</p>
+              <ul class="price-list">
+                <li>Everything in Free</li>
+                <li>AI Video Form Check (0–100 score &amp; corrections)</li>
+                <li>Unlimited AI Coach for splits &amp; recovery</li>
+                <li>No personal API keys required</li>
+                <li>Priority cloud backup</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-primary btn-block">Join Pro Waitlist</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Waitlist -->
+      <section class="section" id="waitlist">
+        <div class="container">
+          <div class="waitlist-card" data-reveal>
+            <div>
+              <p class="eyebrow">Early Access</p>
+              <h2 style="font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 10px;">
+                Get founding pricing for GRAVITAS Pro.
+              </h2>
+              <p style="color: var(--muted);">
+                Use the free workout tracker today, and leave your email to get early access when
+                managed Pro AI subscriptions open.
+              </p>
+            </div>
+
+            <form class="waitlist-form" id="waitlistForm" novalidate>
+              <div class="field">
+                <label for="wlName">Name</label>
+                <input id="wlName" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="wlEmail">Email</label>
+                <input id="wlEmail" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="wlGoal">Primary Goal</label>
+                <select id="wlGoal" name="goal">
+                  <option value="Strength & Hypertrophy">Strength &amp; Muscle Growth</option>
+                  <option value="AI Form Check">AI Form Check &amp; Technique</option>
+                  <option value="Consistent Split">Consistent Weekly Split</option>
+                  <option value="Fat Loss & Conditioning">Fat Loss &amp; Conditioning</option>
+                </select>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit" id="wlSubmit">
+                Join Early Access
+              </button>
+              <p class="form-status" id="wlStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section-alt" id="faq">
+        <div class="container">
+          <div class="section-head centered" data-reveal>
+            <p class="eyebrow">FAQ</p>
+            <h2>Common questions</h2>
+          </div>
+
+          <div class="faq-list" id="faqList" data-reveal>
+            <div class="faq-item open">
+              <button class="faq-q" type="button" aria-expanded="true">
+                Does GRAVITAS work offline in the gym?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-a">
+                Yes. GRAVITAS is a local-first Progressive Web App. Your plans and workout sets save
+                directly to your device and sync when you reconnect.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">
+                Do I need to download an app from the App Store or Play Store?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-a">
+                No. Open GRAVITAS in Chrome or Safari and use “Add to Home Screen” to install it
+                directly on your phone.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">
+                What is free vs. paid Pro?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-a">
+                The 542-exercise library, workout splits, offline logger, muscle maps, and strength
+                stats are free. Pro adds managed AI Video Form Check and unlimited AI Coach access.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">
+                Can I switch between kg and lbs?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-a">
+                Yes, you can switch between kg and lbs anytime in your Profile settings, along with
+                dark or light theme.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="yearSpan">2026</span> GRAVITAS</span>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#exercise-lab">Exercise Guide</a>
+          <a href="#pricing">Pricing</a>
+          <a href="../web/index.html" class="js-app-link">Open App</a>
+          <a href="mailto:hello@gravitasfit.app" id="footerContact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

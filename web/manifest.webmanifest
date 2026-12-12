@@ -1,0 +1,19 @@
+{
+  "name": "GRAVITAS Gym Tracker",
+  "short_name": "GRAVITAS",
+  "description": "Mobile workout planner, exercise library, active workout logger, and strength tracker.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2f5446",
+  "background_color": "#e7eae4",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
